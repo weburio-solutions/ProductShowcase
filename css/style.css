@@ -1,0 +1,7 @@
+body { font-family: Inter, Arial, sans-serif; margin:20px; background:#f6f7fb; color:#222; }
+header { text-align:center; margin-bottom:18px; }
+#product-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:12px; }
+.card { background:#fff; border-radius:8px; padding:14px; box-shadow:0 6px 18px rgba(0,0,0,0.05); }
+.card h3 { margin:0 0 8px 0; font-size:18px; }
+.card p { margin:0 0 12px 0; color:#666; }
+.card a { display:inline-block; padding:8px 10px; background:#152039; color:#fff; border-radius:6px; text-decoration:none; }

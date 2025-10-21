@@ -1,0 +1,9 @@
+
+## Files
+- `index.html` — main page
+- `css/styles.css` — styles
+- `js/products.js` — frontend logic
+- `data/products.json` — demo data
+
+## License
+MIT — see LICENSE

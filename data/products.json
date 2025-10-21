@@ -1,0 +1,16 @@
+[
+  {
+    "id":1,
+    "name":"Product Catalog UI",
+    "shortDescription":"Simple product catalog module ready for integration.",
+    "version":"v1.0.0",
+    "demoUrl":"https://example.com/demo1"
+  },
+  {
+    "id":2,
+    "name":"Checkout Widget",
+    "shortDescription":"Lightweight checkout widget with API hooks.",
+    "version":"v1.0.0",
+    "demoUrl":"https://example.com/demo2"
+  }
+]
